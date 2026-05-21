@@ -1,6 +1,8 @@
 name: Fault Injection CI Check
 
-on: [push]
+on:
+  push:
+  workflow_dispatch:
 
 jobs:
   check-code-quality:
