@@ -1,8 +1,6 @@
 name: Fault Injection CI Check
 
-on:
-  push:
-    branches: ['fault-inject-*']
+on: [push]
 
 jobs:
   check-code-quality:
